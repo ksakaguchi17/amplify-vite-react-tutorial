@@ -23,3 +23,15 @@ See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more inform
 ## License
 
 This library is licensed under the MIT-0 License. See the LICENSE file.
+
+## Run Local with devcontainer
+
+- Download amplify_outputs.json from AWS console > AWS Amplify > `main: Deploy` > `Deployed buckend resources`.
+- Open workspace with Dev Container.
+- Run below command.
+
+    ```
+    npm run dev -- --host 0.0.0.0
+    ```
+
+- Open http://localhost:5173/ with browser.
